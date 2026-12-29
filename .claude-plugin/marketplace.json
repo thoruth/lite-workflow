@@ -1,0 +1,12 @@
+{
+  "name": "lite-workflow",
+  "description": "The lite-workflow plugin",
+  "owner": { "name": "thoruth" },
+  "plugins": [
+    {
+      "name": "lite-workflow",
+      "source": "./",
+      "description": "Spec, plan, build workflow with a guard hook and interview decks."
+    }
+  ]
+}

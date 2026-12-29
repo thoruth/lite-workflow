@@ -1,0 +1,7 @@
+{
+  "name": "lite-workflow",
+  "version": "18.0.0",
+  "description": "Spec, plan, build: a development workflow for changes bigger than a one-file fix, with owner approval between phases and parallel subagents in the build.",
+  "author": { "name": "thoruth" },
+  "repository": "https://github.com/thoruth/lite-workflow"
+}
